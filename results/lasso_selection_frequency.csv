@@ -1,0 +1,495 @@
+,0
+bmi smoker_yes,1.0
+age^3,1.0
+bmi^2 smoker_yes^2,1.0
+bmi^2 smoker_yes,1.0
+bmi^3 region_southeast,1.0
+age^2,1.0
+age^3 children,0.95
+age bmi,0.95
+children,0.9
+bmi children,0.9
+children sex_male^2 region_southwest,0.85
+bmi^3 region_southwest,0.85
+age bmi^2 smoker_yes,0.85
+region_southwest^2,0.8
+bmi^2 children region_northwest,0.8
+age children smoker_yes region_northwest,0.75
+age,0.7
+age^3 region_southeast,0.7
+age children smoker_yes region_southeast,0.65
+sex_male^2 smoker_yes region_northwest,0.65
+age^4,0.65
+bmi^2 smoker_yes region_northwest,0.6
+sex_male,0.6
+bmi sex_male smoker_yes region_southwest,0.55
+bmi^4,0.5
+bmi^2 smoker_yes region_southwest,0.5
+children sex_male region_southwest,0.45
+age bmi sex_male smoker_yes,0.45
+bmi^2 sex_male region_southeast,0.45
+region_southwest,0.45
+bmi^2 smoker_yes region_southeast,0.4
+bmi,0.4
+children^3 region_northwest,0.35
+age^2 bmi,0.35
+age region_northwest^2,0.35
+sex_male smoker_yes^2 region_northwest,0.35
+age children^2 region_southeast,0.35
+age^2 smoker_yes region_southwest,0.35
+sex_male^4,0.3
+age^3 bmi,0.3
+sex_male^3,0.3
+children sex_male region_southwest^2,0.3
+sex_male smoker_yes region_northwest,0.3
+age children sex_male region_southwest,0.25
+age children sex_male region_northwest,0.25
+region_southwest^3,0.25
+region_southwest^4,0.25
+children sex_male smoker_yes region_southwest,0.25
+age sex_male smoker_yes region_southeast,0.25
+bmi^2 children region_southwest,0.25
+age bmi smoker_yes region_southwest,0.25
+bmi children smoker_yes region_northwest,0.25
+bmi^3 sex_male,0.2
+age^2 smoker_yes region_northwest,0.2
+age children smoker_yes^2,0.2
+age^2 children smoker_yes,0.2
+age^2 sex_male region_northwest,0.2
+region_northwest^2,0.2
+smoker_yes^3 region_northwest,0.2
+region_northwest^4,0.15
+age children sex_male region_southeast,0.15
+age^2 children region_southeast,0.15
+age^3 region_southwest,0.15
+bmi^2 children region_southeast,0.15
+region_northwest,0.15
+age region_northwest,0.15
+sex_male region_northwest,0.15
+children region_southwest^3,0.15
+sex_male^3 region_southwest,0.15
+age^2 children region_southwest,0.1
+children smoker_yes^2,0.1
+children region_southwest,0.1
+sex_male^2 region_southwest,0.1
+bmi region_northwest,0.1
+children region_southwest^2,0.1
+children^2 smoker_yes region_southwest,0.1
+children sex_male^2 smoker_yes,0.1
+bmi children smoker_yes region_southeast,0.1
+bmi children region_northwest,0.1
+children sex_male smoker_yes,0.1
+children^2 sex_male smoker_yes,0.1
+children^3 sex_male,0.1
+sex_male smoker_yes region_northwest^2,0.1
+age^2 sex_male smoker_yes,0.1
+sex_male smoker_yes region_southeast^2,0.05
+smoker_yes^2 region_northwest^2,0.05
+sex_male region_southwest^3,0.05
+sex_male^2 region_southwest^2,0.05
+region_southeast,0.05
+sex_male^2 smoker_yes region_southeast,0.05
+sex_male smoker_yes^2 region_southeast,0.05
+bmi^2 region_northwest^2,0.05
+bmi children region_southwest^2,0.05
+bmi children sex_male region_northwest,0.05
+bmi region_northwest^3,0.05
+bmi sex_male smoker_yes region_southeast,0.05
+bmi sex_male^2 smoker_yes,0.05
+bmi children sex_male region_southeast,0.05
+children^2 smoker_yes region_northwest,0.05
+children sex_male smoker_yes region_northwest,0.05
+children^2 sex_male region_southeast,0.05
+children smoker_yes^3,0.05
+age bmi smoker_yes,0.05
+children^2 smoker_yes^2,0.05
+sex_male^2 region_northwest^2,0.05
+bmi^3 region_northwest,0.05
+age sex_male smoker_yes,0.05
+age children sex_male smoker_yes,0.05
+age smoker_yes region_northwest^2,0.05
+age children smoker_yes region_southwest,0.05
+age children^2 region_northwest,0.05
+age smoker_yes^2 region_northwest,0.05
+bmi children^2 region_southwest,0.05
+bmi children region_southwest,0.05
+bmi^2 children sex_male,0.05
+bmi^2 region_northwest,0.05
+age^2 sex_male region_southwest,0.05
+bmi sex_male smoker_yes,0.05
+region_southeast^3,0.05
+children region_southeast^2,0.05
+children^2 smoker_yes,0.05
+sex_male smoker_yes region_southeast,0.05
+age^3 smoker_yes,0.05
+age region_southeast,0.0
+age children,0.0
+age sex_male,0.0
+sex_male smoker_yes region_southwest^2,0.0
+sex_male region_northwest^3,0.0
+sex_male region_northwest^2 region_southeast,0.0
+smoker_yes region_northwest,0.0
+smoker_yes region_southeast,0.0
+smoker_yes region_southwest,0.0
+region_northwest region_southeast,0.0
+region_northwest region_southwest,0.0
+region_southeast^2,0.0
+region_southeast region_southwest,0.0
+smoker_yes^3 region_southwest,0.0
+smoker_yes^2 region_northwest region_southeast,0.0
+smoker_yes^2 region_northwest region_southwest,0.0
+smoker_yes^2 region_southeast^2,0.0
+sex_male region_northwest^2 region_southwest,0.0
+sex_male region_northwest region_southeast^2,0.0
+smoker_yes region_southeast^2,0.0
+smoker_yes region_southeast region_southwest,0.0
+smoker_yes region_southwest^2,0.0
+region_northwest^3,0.0
+region_northwest^2 region_southeast,0.0
+region_northwest^2 region_southwest,0.0
+region_northwest region_southeast^2,0.0
+children region_southeast region_southwest,0.0
+sex_male^2 smoker_yes,0.0
+bmi region_southeast,0.0
+bmi region_southwest,0.0
+children^2,0.0
+children sex_male,0.0
+children smoker_yes,0.0
+children region_northwest,0.0
+children region_southeast,0.0
+sex_male^2 region_northwest,0.0
+sex_male^2 region_southeast,0.0
+sex_male smoker_yes^2,0.0
+sex_male smoker_yes region_southwest,0.0
+sex_male region_northwest^2,0.0
+sex_male region_northwest region_southeast,0.0
+sex_male region_northwest region_southwest,0.0
+sex_male region_southeast^2,0.0
+children^2 region_northwest,0.0
+children^2 region_southeast,0.0
+children^2 region_southwest,0.0
+children sex_male^2,0.0
+smoker_yes^2 region_southwest,0.0
+smoker_yes region_northwest^2,0.0
+smoker_yes region_northwest region_southeast,0.0
+smoker_yes region_northwest region_southwest,0.0
+age^2 children region_northwest,0.0
+age^2 sex_male^2,0.0
+age^2 sex_male region_southeast,0.0
+region_northwest region_southeast region_southwest,0.0
+region_northwest region_southwest^2,0.0
+region_southeast^2 region_southwest,0.0
+region_southeast region_southwest^2,0.0
+age^3 sex_male,0.0
+age^3 region_northwest,0.0
+age^2 bmi^2,0.0
+age^2 bmi children,0.0
+sex_male region_southeast region_southwest,0.0
+sex_male region_southwest^2,0.0
+smoker_yes^3,0.0
+smoker_yes^2 region_northwest,0.0
+smoker_yes^2 region_southeast,0.0
+age^2 region_northwest region_southwest,0.0
+age^2 region_southeast^2,0.0
+age^2 region_southeast region_southwest,0.0
+age^2 region_southwest^2,0.0
+age bmi^3,0.0
+age bmi^2 children,0.0
+age bmi^2 sex_male,0.0
+age bmi^2 region_northwest,0.0
+age bmi^2 region_southeast,0.0
+age^2 bmi sex_male,0.0
+age^2 bmi smoker_yes,0.0
+age^2 bmi region_northwest,0.0
+age^2 bmi region_southeast,0.0
+age^2 bmi region_southwest,0.0
+age^2 children^2,0.0
+age^2 children sex_male,0.0
+age^2 smoker_yes^2,0.0
+age^2 smoker_yes region_southeast,0.0
+age^2 region_northwest^2,0.0
+children sex_male region_northwest,0.0
+children sex_male region_southeast,0.0
+children smoker_yes region_northwest,0.0
+children smoker_yes region_southeast,0.0
+children smoker_yes region_southwest,0.0
+children region_northwest^2,0.0
+children region_northwest region_southeast,0.0
+children region_northwest region_southwest,0.0
+bmi sex_male region_northwest,0.0
+bmi sex_male region_southeast,0.0
+bmi sex_male region_southwest,0.0
+bmi smoker_yes^2,0.0
+age^2 region_northwest region_southeast,0.0
+age children^2 region_southwest,0.0
+age children sex_male^2,0.0
+age bmi^2 region_southwest,0.0
+age bmi children^2,0.0
+age bmi children sex_male,0.0
+age bmi children smoker_yes,0.0
+age bmi children region_northwest,0.0
+age bmi children region_southeast,0.0
+age bmi children region_southwest,0.0
+age bmi sex_male^2,0.0
+age bmi sex_male region_northwest,0.0
+age bmi sex_male region_southeast,0.0
+age bmi sex_male region_southwest,0.0
+age bmi smoker_yes^2,0.0
+age bmi smoker_yes region_northwest,0.0
+age bmi smoker_yes region_southeast,0.0
+age children region_southeast region_southwest,0.0
+age children region_southwest^2,0.0
+age sex_male^3,0.0
+age sex_male^2 smoker_yes,0.0
+age sex_male^2 region_northwest,0.0
+age sex_male^2 region_southeast,0.0
+age sex_male^2 region_southwest,0.0
+age bmi region_northwest^2,0.0
+age bmi region_northwest region_southeast,0.0
+age bmi region_northwest region_southwest,0.0
+age bmi region_southeast^2,0.0
+age bmi region_southeast region_southwest,0.0
+age bmi region_southwest^2,0.0
+age children^3,0.0
+age children^2 sex_male,0.0
+age children^2 smoker_yes,0.0
+bmi^3,0.0
+bmi^2 children,0.0
+bmi^2 sex_male,0.0
+age sex_male region_northwest region_southeast,0.0
+age sex_male region_northwest region_southwest,0.0
+age sex_male region_southeast^2,0.0
+age sex_male region_southeast region_southwest,0.0
+age sex_male region_southwest^2,0.0
+age smoker_yes^3,0.0
+age smoker_yes^2 region_southeast,0.0
+age smoker_yes^2 region_southwest,0.0
+age smoker_yes region_northwest region_southeast,0.0
+age children region_northwest^2,0.0
+age children region_northwest region_southeast,0.0
+age children region_northwest region_southwest,0.0
+age children region_southeast^2,0.0
+age sex_male smoker_yes region_northwest,0.0
+age sex_male smoker_yes region_southwest,0.0
+age sex_male region_northwest^2,0.0
+bmi smoker_yes region_northwest,0.0
+bmi smoker_yes region_southeast,0.0
+bmi smoker_yes region_southwest,0.0
+bmi region_northwest^2,0.0
+bmi region_northwest region_southeast,0.0
+bmi region_northwest region_southwest,0.0
+bmi region_southeast^2,0.0
+bmi region_southeast region_southwest,0.0
+bmi region_southwest^2,0.0
+children^3,0.0
+children^2 sex_male,0.0
+age region_southeast region_southwest,0.0
+age region_southwest^2,0.0
+age smoker_yes region_northwest region_southwest,0.0
+age smoker_yes region_southeast^2,0.0
+age smoker_yes region_southeast region_southwest,0.0
+age smoker_yes region_southwest^2,0.0
+age region_northwest^3,0.0
+age region_northwest^2 region_southeast,0.0
+age region_northwest^2 region_southwest,0.0
+age region_northwest region_southeast^2,0.0
+age region_northwest region_southeast region_southwest,0.0
+age region_northwest region_southwest^2,0.0
+age region_southeast^3,0.0
+age region_southeast^2 region_southwest,0.0
+age region_southeast region_southwest^2,0.0
+age region_southwest^3,0.0
+bmi^3 children,0.0
+age sex_male smoker_yes^2,0.0
+bmi^2 region_northwest region_southwest,0.0
+bmi^2 region_southeast^2,0.0
+bmi^2 region_southeast region_southwest,0.0
+bmi^2 region_southwest^2,0.0
+bmi children^3,0.0
+bmi children^2 sex_male,0.0
+bmi children^2 smoker_yes,0.0
+bmi children^2 region_northwest,0.0
+bmi children^2 region_southeast,0.0
+bmi^3 smoker_yes,0.0
+bmi^2 children^2,0.0
+bmi^2 children smoker_yes,0.0
+bmi^2 sex_male^2,0.0
+bmi^2 sex_male smoker_yes,0.0
+bmi^2 sex_male region_northwest,0.0
+bmi^2 sex_male region_southwest,0.0
+bmi children region_northwest region_southwest,0.0
+bmi children region_southeast^2,0.0
+bmi children region_southeast region_southwest,0.0
+bmi sex_male^3,0.0
+bmi^2 region_southeast,0.0
+bmi^2 region_southwest,0.0
+bmi children^2,0.0
+bmi children sex_male,0.0
+bmi children smoker_yes,0.0
+bmi children region_southeast,0.0
+bmi sex_male^2,0.0
+age children region_northwest,0.0
+age children region_southeast,0.0
+age children region_southwest,0.0
+age sex_male^2,0.0
+bmi^2 region_northwest region_southeast,0.0
+bmi sex_male smoker_yes region_northwest,0.0
+bmi sex_male region_northwest^2,0.0
+bmi sex_male region_northwest region_southeast,0.0
+bmi sex_male region_northwest region_southwest,0.0
+bmi sex_male region_southeast^2,0.0
+bmi sex_male region_southeast region_southwest,0.0
+bmi sex_male region_southwest^2,0.0
+bmi smoker_yes^3,0.0
+bmi smoker_yes^2 region_northwest,0.0
+bmi children sex_male^2,0.0
+bmi children sex_male smoker_yes,0.0
+bmi children sex_male region_southwest,0.0
+bmi children smoker_yes^2,0.0
+bmi children smoker_yes region_southwest,0.0
+bmi children region_northwest^2,0.0
+bmi children region_northwest region_southeast,0.0
+age^2 region_northwest,0.0
+age^2 region_southeast,0.0
+bmi smoker_yes region_southeast^2,0.0
+bmi smoker_yes region_southeast region_southwest,0.0
+bmi smoker_yes region_southwest^2,0.0
+bmi region_northwest^2 region_southeast,0.0
+bmi region_northwest^2 region_southwest,0.0
+bmi region_northwest region_southeast^2,0.0
+bmi region_northwest region_southeast region_southwest,0.0
+bmi region_northwest region_southwest^2,0.0
+bmi region_southeast^3,0.0
+bmi region_southeast^2 region_southwest,0.0
+bmi sex_male^2 region_northwest,0.0
+bmi sex_male^2 region_southeast,0.0
+bmi sex_male^2 region_southwest,0.0
+bmi sex_male smoker_yes^2,0.0
+bmi smoker_yes region_northwest^2,0.0
+bmi smoker_yes region_northwest region_southeast,0.0
+bmi smoker_yes region_northwest region_southwest,0.0
+age sex_male region_northwest,0.0
+age sex_male region_southeast,0.0
+age sex_male region_southwest,0.0
+age smoker_yes^2,0.0
+age smoker_yes region_northwest,0.0
+age smoker_yes region_southeast,0.0
+age smoker_yes region_southwest,0.0
+age region_northwest region_southeast,0.0
+age region_northwest region_southwest,0.0
+age region_southeast^2,0.0
+age^2 children,0.0
+age^2 sex_male,0.0
+age^2 smoker_yes,0.0
+children sex_male^2 region_northwest,0.0
+children sex_male^2 region_southeast,0.0
+children sex_male smoker_yes^2,0.0
+children sex_male smoker_yes region_southeast,0.0
+bmi region_southeast region_southwest^2,0.0
+bmi region_southwest^3,0.0
+children^4,0.0
+children^3 smoker_yes,0.0
+children^3 region_southeast,0.0
+children^3 region_southwest,0.0
+children^2 sex_male^2,0.0
+children^2 sex_male region_northwest,0.0
+children^2 sex_male region_southwest,0.0
+children^2 smoker_yes region_southeast,0.0
+bmi smoker_yes^2 region_southeast,0.0
+bmi smoker_yes^2 region_southwest,0.0
+children smoker_yes^2 region_northwest,0.0
+children smoker_yes^2 region_southeast,0.0
+children smoker_yes^2 region_southwest,0.0
+children smoker_yes region_northwest^2,0.0
+children smoker_yes region_northwest region_southeast,0.0
+children smoker_yes region_northwest region_southwest,0.0
+children smoker_yes region_southeast^2,0.0
+children smoker_yes region_southeast region_southwest,0.0
+children smoker_yes region_southwest^2,0.0
+children^2 region_northwest^2,0.0
+children^2 region_northwest region_southeast,0.0
+children^2 region_northwest region_southwest,0.0
+children^2 region_southeast^2,0.0
+children^2 region_southeast region_southwest,0.0
+children^2 region_southwest^2,0.0
+children sex_male^3,0.0
+children sex_male region_southeast^2,0.0
+children sex_male region_southeast region_southwest,0.0
+age^2 region_southwest,0.0
+age bmi^2,0.0
+age bmi children,0.0
+age bmi sex_male,0.0
+age bmi region_northwest,0.0
+age bmi region_southeast,0.0
+age bmi region_southwest,0.0
+age children^2,0.0
+age children sex_male,0.0
+age children smoker_yes,0.0
+sex_male smoker_yes,0.0
+sex_male region_southeast,0.0
+sex_male region_southwest,0.0
+smoker_yes^2,0.0
+children region_northwest^3,0.0
+children region_northwest^2 region_southeast,0.0
+children region_northwest^2 region_southwest,0.0
+children region_northwest region_southeast^2,0.0
+children region_northwest region_southeast region_southwest,0.0
+children region_northwest region_southwest^2,0.0
+children region_southeast^3,0.0
+children region_southeast^2 region_southwest,0.0
+children region_southeast region_southwest^2,0.0
+sex_male^3 smoker_yes,0.0
+sex_male^3 region_northwest,0.0
+sex_male^3 region_southeast,0.0
+sex_male^2 smoker_yes^2,0.0
+children sex_male region_northwest^2,0.0
+children sex_male region_northwest region_southeast,0.0
+children sex_male region_northwest region_southwest,0.0
+sex_male region_northwest region_southeast region_southwest,0.0
+sex_male region_northwest region_southwest^2,0.0
+sex_male region_southeast^3,0.0
+sex_male region_southeast^2 region_southwest,0.0
+sex_male region_southeast region_southwest^2,0.0
+smoker_yes^4,0.0
+smoker_yes^3 region_southeast,0.0
+sex_male^2 smoker_yes region_southwest,0.0
+sex_male^2 region_northwest region_southeast,0.0
+sex_male^2 region_northwest region_southwest,0.0
+sex_male^2 region_southeast^2,0.0
+sex_male^2 region_southeast region_southwest,0.0
+sex_male smoker_yes^3,0.0
+sex_male smoker_yes^2 region_southwest,0.0
+sex_male smoker_yes region_northwest region_southeast,0.0
+sex_male smoker_yes region_northwest region_southwest,0.0
+age smoker_yes,0.0
+age region_southwest,0.0
+bmi^2,0.0
+smoker_yes,0.0
+bmi sex_male,0.0
+region_northwest^2 region_southeast region_southwest,0.0
+region_northwest^2 region_southwest^2,0.0
+region_northwest region_southeast^3,0.0
+region_northwest region_southeast^2 region_southwest,0.0
+region_northwest region_southeast region_southwest^2,0.0
+region_northwest region_southwest^3,0.0
+region_southeast^4,0.0
+region_southeast^3 region_southwest,0.0
+region_southeast^2 region_southwest^2,0.0
+region_southeast region_southwest^3,0.0
+sex_male smoker_yes region_southeast region_southwest,0.0
+sex_male^2,0.0
+smoker_yes region_southwest^3,0.0
+region_northwest^3 region_southeast,0.0
+region_northwest^3 region_southwest,0.0
+region_northwest^2 region_southeast^2,0.0
+smoker_yes^2 region_southeast region_southwest,0.0
+smoker_yes^2 region_southwest^2,0.0
+smoker_yes region_northwest^3,0.0
+smoker_yes region_northwest^2 region_southeast,0.0
+smoker_yes region_northwest^2 region_southwest,0.0
+smoker_yes region_northwest region_southeast^2,0.0
+smoker_yes region_northwest region_southeast region_southwest,0.0
+smoker_yes region_northwest region_southwest^2,0.0
+smoker_yes region_southeast^3,0.0
+smoker_yes region_southeast^2 region_southwest,0.0
+smoker_yes region_southeast region_southwest^2,0.0
